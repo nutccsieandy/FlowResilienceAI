@@ -320,7 +320,126 @@ FlowResilienceAI follows a defense-in-depth strategy:
 - Cross-domain Collaboration
 
 ---
+# 📜 FlowResilienceAI Enterprise Changelog
 
+---
+
+# v1.0 Prototype
+Initial Release
+
+### Features
+- 基本 GIS 地圖
+- 災害事件管理
+- 使用者登入
+- PHP + MySQL 架構
+
+---
+
+# v2.0 Data Integration
+
+### New Features
+
+- 政府 Open Data 串接
+- 氣象資料整合
+- 水位資料整合
+- ETL Pipeline
+
+### Improvements
+
+- 資料清理
+- 自動更新排程
+
+---
+
+# v3.0 AI Prediction
+
+### New Features
+
+- LSTM 時間序列預測
+- XGBoost 分類
+- Random Forest
+- AI Risk Score
+
+### Improvements
+
+- 預測速度提升
+- 模型管理
+
+---
+
+# v4.0 GIS Intelligence
+
+### New Features
+
+- Leaflet GIS
+- Cesium 3D
+- 即時事件圖層
+- 熱點分析
+
+---
+
+# v5.0 Emergency Decision
+
+### New Features
+
+- Barrier Dam Detection
+- Failure Time Estimation
+- Evacuation Planning
+- Scenario Simulation
+
+---
+
+# v6.0 AI Copilot
+
+### New Features
+
+- Groq LLM
+- AI Copilot
+- SHAP Explainable AI
+- AI Disaster Summary
+- AI Report Generation
+- SOP Recommendation
+
+---
+
+# v7.0 Enterprise
+
+### Major Release
+
+#### Security
+
+- Zero Trust
+- RBAC
+- ABAC
+- JWT
+- OAuth2
+- Audit Log
+- HTTPS
+- Backup
+
+#### Architecture
+
+- Flask Modular Services
+- FastAPI AI Services
+- Docker
+- Redis
+- WebSocket
+- API Gateway
+
+#### AI
+
+- Explainable AI
+- Hybrid AI
+- Model Fusion
+- AI Confidence Score
+
+#### Platform
+
+- Public PWA
+- Admin Dashboard
+- GIS Dashboard
+- AI Copilot
+- Government Open Data
 # 📄 License
 
 MIT License
